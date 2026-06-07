@@ -963,29 +963,53 @@ header.scrolled .logo-signboard {
   bottom: 30px;
   right: 30px;
   z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
 }
 
-.whatsapp-bubble {
+.floating-bubble-wrapper {
+  position: relative;
   width: 60px;
   height: 60px;
-  background-color: var(--whatsapp-green);
+}
+
+.floating-bubble {
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), var(--glow-green);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
   transition: var(--transition-normal);
   color: #ffffff;
 }
 
-.whatsapp-bubble svg {
+.floating-bubble svg {
   width: 30px;
   height: 30px;
+}
+
+.whatsapp-bubble {
+  background-color: var(--whatsapp-green);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), var(--glow-green);
 }
 
 .whatsapp-bubble:hover {
   background-color: var(--whatsapp-green-hover);
   transform: scale(1.1) rotate(5deg);
+}
+
+.waze-bubble {
+  background-color: #33ccff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 15px rgba(51, 204, 255, 0.4);
+}
+
+.waze-bubble:hover {
+  background-color: #00b0ff;
+  transform: scale(1.1) rotate(-5deg);
 }
 
 .pulse-ring {
